@@ -1,0 +1,24 @@
+---
+import "../styles/global.css";
+
+const { title } = Astro.props;
+const name = "Tony"; 
+
+// console.log({name}) // ini akan muncul di terminal, bukan di console saat inspeksi website
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{name} | {title}</title>
+  </head>
+  <body>
+    <h1 class="header">Layouts</h1>
+    <slot>
+      <!-- Ini adalah isi konten dari luar -->
+    </slot>
+  </body>
+</html>

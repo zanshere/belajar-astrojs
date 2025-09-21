@@ -1,0 +1,30 @@
+---
+import Layouts from "../layouts/Layouts.astro";
+import Link from "../components/Link.astro";
+
+const name = "Tony";
+const title = "Homepage";
+---
+
+<Layouts title={title}>
+  <h1>Welcome to {name}'s {title}</h1>
+  <Link linkCss="link" link="/about" contentLink="Go to About Page"/>
+  <Link linkCss="link" link="/project" contentLink="Go to Project Page"/>
+  <Link linkCss="link" link="/contact" contentLink="Go to Contact Page"/>
+</Layouts>
+
+<!-- <style lang="scss">
+  // Untuk pakai sass install dulu -> npm install -D sass
+  .link {
+    text-decoration: none;
+    background-color: skyblue;
+    color: white;
+    border-radius: 10px;
+    padding: 12px 4px;
+    transition: 0.2s ease-in-out;
+    &:hover {
+      background-color: midnightblue;
+      transition: 0.2s ease-in-out;
+    }
+  }
+</style> -->
